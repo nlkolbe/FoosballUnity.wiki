@@ -12,4 +12,6 @@ Quick introduction / getting started:
 
 5: Download this project (FoosballUnity) and get it running by using "ng serve" in a command window. The client will then be accessible on http://localhost:4200/ and can be used, if the database is setup, the rat pack server in running on port 5050 etc. (In some situations Google Chrome may have a problem due to CORS security, but I haven't seen them in a while, so they are probably now relevant anymore).
 
+6: Alter the table tbl_players so it get an extra column, which must be "   `registeredRFIDTag` text NOT NULL   "
+
 (If the instructions above have been followed, but something isn't working, please contact me (Nikolaj))
